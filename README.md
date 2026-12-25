@@ -90,6 +90,7 @@ Community projects are where the ecosystem gets interesting, because people inev
 
 - **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)** — A focused collection of CRO, copywriting, SEO, analytics, and growth-engineering Skills for Claude Code and other agents.
 - **[Developer GTM Claude Skills](https://github.com/infrasity-labs/dev-gtm-claude-skills)** — A broad cross-agent collection spanning developer GTM, SEO, writing, Notion, product design, coding, and job-search workflows.
+- **[leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills)** - GTM skills for Claude, ChatGPT and Cursor: build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean.
 
 ### 📊 Data & Analysis
 
